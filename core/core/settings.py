@@ -41,6 +41,7 @@ INSTALLED_APPS = [
 
     # our apps
     'account.apps.AccountConfig',
+    'blog.apps.BlogConfig',
 
 ]
 
@@ -126,7 +127,7 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 STATICFILES_DIRS = [
-    BASE_DIR / "static",
+    BASE_DIR / "staticfiles",
 ]
 
 # Default primary key field type
