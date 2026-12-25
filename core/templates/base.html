@@ -3,10 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>{%block title%}home{%endblock%}</title>
+    {%block style%} {%endblock%}
   </head>
   <body>
-    <h1>base</h1>
-    <h5>{{ name }}</h5>
+    {%block content%} {%endblock%}
+    {%block script%} {%endblock%}
   </body>
 </html>
