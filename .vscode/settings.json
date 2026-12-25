@@ -1,0 +1,10 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "database": "${workspaceFolder:Django-Advance-Blog}/core/db.sqlite3",
+      "name": "dajngo"
+    }
+  ]
+}
